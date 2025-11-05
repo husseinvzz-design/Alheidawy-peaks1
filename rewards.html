@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الخصومات والمكافآت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>الخصومات والمكافآت</h1>
+    <nav class="nav">
+      <a href="index.html">الموظفين</a>
+      <a href="rewards.html">الخصومات / المكافآت</a>
+      <a href="rooms.html">الحجرات</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>تسجيل خصم أو مكافأة</h2>
+      <form id="entry-form">
+        <label>الموظف
+          <select id="entry-employee" required></select>
+        </label>
+        <label>المبلغ (اكتب قيمة موجبة للخصم أو سالبة لمكافأة)
+          <input type="number" id="entry-amount" step="0.01" required>
+        </label>
+        <label>السبب
+          <input type="text" id="entry-reason" required>
+        </label>
+        <label>ارسال اشعار واتساب؟
+          <input type="checkbox" id="entry-wa" checked>
+        </label>
+        <button type="submit" class="btn">تطبيق</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>سجل المعاملات</h2>
+      <table id="entries-table">
+        <thead>
+          <tr>
+            <th>الموظف</th>
+            <th>المبلغ</th>
+            <th>النوع</th>
+            <th>السبب</th>
+            <th>التاريخ والوقت</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">عند تطبيق خصم/مكافأة سيفتح رابط واتساب مع رسالة مهيأة (يتطلب واتساب على الهاتف أو ويب).</footer>
+  <script src="script.js"></script>
+</body>
+</html>

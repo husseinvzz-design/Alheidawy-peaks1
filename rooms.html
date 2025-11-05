@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الحجرات اليومية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>نظام الحجرات</h1>
+    <nav class="nav">
+      <a href="index.html">الموظفين</a>
+      <a href="rewards.html">الخصومات / المكافآت</a>
+      <a href="rooms.html">الحجرات</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>إضافة سجل حجرات لليوم</h2>
+      <form id="rooms-form">
+        <label>التاريخ
+          <input type="date" id="room-date" required>
+        </label>
+        <label>عدد الحجرات الكلي
+          <input type="number" id="room-total" min="0" required>
+        </label>
+        <label>عدد الحجرات الوهمي
+          <input type="number" id="room-fake" min="0" value="0" required>
+        </label>
+        <label>سبب الحجر الوهمي
+          <input type="text" id="room-fake-reason" placeholder="اختياري">
+        </label>
+        <button type="submit" class="btn">حفظ</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>سجل الحجرات</h2>
+      <table id="rooms-table">
+        <thead>
+          <tr>
+            <th>التاريخ</th>
+            <th>الكلي</th>
+            <th>الوهمي</th>
+            <th>الصافي</th>
+            <th>السبب</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">سهل وبسيط — البيانات تحفظ في المتصفح (LocalStorage).</footer>
+  <script src="script.js"></script>
+</body>
+</html>
